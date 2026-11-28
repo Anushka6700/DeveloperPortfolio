@@ -1,0 +1,3 @@
+Backup created successfully!
+File: /home/anushka/DeveloperPortfolio_Backups/backup_2026-11-28_15-57-21.tar.gz
+Size: 20K

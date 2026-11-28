@@ -1,0 +1,22 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Anushka Khatana
+Roll Number: 2601730432
+Date: Sat Nov 28 15:56:15 UTC 2026
+
+CPU Information:
+Model name:          Intel(R) Core(TM) i7-7600U CPU @ 2.80GHz
+CPU Cores: 4
+
+Memory Information:
+Total Memory: 7.9Gi
+Used Memory: 5.8Gi
+
+Top 3 Processes by CPU Usage:
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+anushka    472 33.3  0.0  15192  2696 tty2     R    15:56   0:00 ps aux --sort=-%cpu
+anushka    473 33.3  0.0  24336  4100 tty2     S    15:56   0:00 head -4
+anushka    463 15.0  0.0  12980  1888 tty2     S    15:56   0:00 /bin/bash ./ShellScripts/sysinfo.sh
+
+Report generated successfully.
