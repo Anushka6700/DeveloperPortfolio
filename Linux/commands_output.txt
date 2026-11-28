@@ -1,0 +1,45 @@
+===== ls -la ~ =====
+total 20
+drwxr-x--- 1 anushka anushka 4096 Nov 28 15:46 .
+drwxr-xr-x 1 root    root    4096 Nov  2 06:07 ..
+-rw------- 1 anushka anushka 9879 Nov 26 07:09 .bash_history
+-rw-r--r-- 1 anushka anushka  220 Nov  2 06:07 .bash_logout
+-rw-r--r-- 1 anushka anushka 3771 Nov  2 06:07 .bashrc
+-rw-rw-r-- 1 anushka anushka   88 Nov 11 14:47 .gitconfig
+-rw-rw-r-- 1 anushka anushka    0 Nov 28 15:46 .hushlogin
+drwxr-xr-x 1 anushka anushka 4096 Nov  2 06:09 .landscape
+-rw------- 1 anushka anushka   20 Nov 11 19:47 .lesshst
+drwx------ 1 anushka anushka 4096 Nov  3 05:42 .local
+-rw-rw-r-- 1 anushka anushka    0 Nov 28 15:42 .motd_shown
+-rw-r--r-- 1 anushka anushka  807 Nov  2 06:07 .profile
+drwxrwxr-x 1 anushka anushka 4096 Nov 28 15:43 DeveloperPortfolio
+drwxrwxr-x 1 anushka anushka 4096 Nov 11 14:48 cse103_lab
+-rw-rw-r-- 1 anushka anushka  233 Nov  3 05:49 demo.sh
+-rw-rw-r-- 1 anushka anushka  233 Nov  3 05:50 demo.sh.save
+drwxrwxr-x 1 anushka anushka 4096 Nov 26 05:40 developer-portfolio
+
+===== ps aux | head -10 =====
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.0   8952   332 ?        Ssl  15:42   0:00 /init
+root        77  0.0  0.0   8952   232 tty2     Ss   15:42   0:00 /init
+root        78  0.0  0.0  14300  3912 tty2     S    15:42   0:00 -bash
+root       103  0.0  0.0  16528  2816 tty2     S    15:42   0:00 su - anushka
+anushka    105  0.0  0.0  14288  3956 tty2     S    15:42   0:00 -bash
+anushka    397  0.0  0.0  15192  2688 tty2     R    15:54   0:00 ps aux
+anushka    398  0.0  0.0  24336  4108 tty2     S    15:54   0:00 head -10
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          238G   70G  169G  30% /
+none            238G   70G  169G  30% /dev
+none            238G   70G  169G  30% /run
+none            238G   70G  169G  30% /run/lock
+none            238G   70G  169G  30% /run/shm
+none            238G   70G  169G  30% /run/user
+tmpfs           238G   70G  169G  30% /sys/fs/cgroup
+C:\             238G   70G  169G  30% /mnt/c
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.9Gi       5.9Gi       2.0Gi        17Mi       223Mi       2.0Gi
+Swap:           24Gi       905Mi        23Gi
