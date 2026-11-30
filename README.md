@@ -56,3 +56,26 @@ K.R. Mangalam University
 
 - **GitHub:** [Anushka6700](https://github.com/Anushka6700)
 - **LinkedIn:** [Anushka Khatana](https://www.linkedin.com/in/khatanaanushka301295/)
+
+## 📁 Project Structure
+
+- `Linux/` — System profile and Linux command outputs.
+- `ShellScripts/` — System information and backup scripts with outputs.
+- `API/` — GitHub and JSONPlaceholder API data and documentation.
+- `Portfolio/` — Résumé and learning roadmap.
+- `Screenshots/` — Project demonstration screenshots.
+- `index.html` — Main portfolio webpage.
+
+## 🚀 Running the Shell Scripts
+
+To generate a system information report:
+
+    ./ShellScripts/sysinfo.sh
+
+To create a backup of a folder:
+
+    ./ShellScripts/backup.sh <folder_path>
+
+## 📌 Project Purpose
+
+This repository demonstrates practical learning in Linux, Bash scripting, API integration, Git, GitHub and basic web development.
