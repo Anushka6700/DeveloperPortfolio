@@ -1,40 +1,58 @@
-# Anushka Khatana
+# Anushka Khatana — Developer Portfolio
 
 Welcome to my Developer Portfolio!
 
-I am a first-year B.Tech student specialising in Computer Science and Engineering (AI/ML) at K.R. Mangalam University (2026–2030).
+I am a first-year B.Tech student specialising in Computer Science and Engineering (Artificial Intelligence and Machine Learning) at K.R. Mangalam University (2026–2030).
 
-## About Me
+## 👩‍💻 About Me
+
 - Learning Python and programming fundamentals.
 - Exploring Linux, Git and GitHub.
 - Interested in Artificial Intelligence and Machine Learning.
 - Building practical projects and improving my technical skills.
 
-## Technical Skills
-- Python (Beginner)
-- Linux and Bash (Basics)
-- Git and GitHub
-- Markdown
-- REST API fundamentals
+## 🛠️ Technical Skills
 
-## Projects
+- **Programming:** Python (Beginner)
+- **Operating Systems:** Linux and Bash (Basics)
+- **Version Control:** Git and GitHub
+- **Web Technologies:** HTML and CSS (Basics)
+- **API Tools:** curl and jq (Basics)
+- **Documentation:** Markdown
 
-### 1. CSE103 Lab Repository
-Organised coursework demonstrating Git/GitHub workflows, Python files, documentation and shell scripting.
+## 📂 Projects
 
-[View Repository](https://github.com/Anushka6700/cse103-lab-LAB3)
+### 1. Developer Portfolio — CSE103 Capstone
 
-## Education
+A practical project demonstrating Linux commands, shell scripting, API integration and portfolio development.
+
+- Documented Linux system information and command outputs.
+- Developed Bash scripts for system information and folder backups.
+- Retrieved and processed data using public APIs with curl and jq.
+- Organised project files using Git and GitHub.
+
+[View Developer Portfolio](https://github.com/Anushka6700/DeveloperPortfolio)
+
+### 2. Personal Portfolio Website
+
+A personal website created using HTML and CSS to practise web development and webpage design.
+
+[View Personal Portfolio](https://github.com/Anushka6700/Anushka-s_Portfolio)
+
+## 🎓 Education
+
 **B.Tech — Computer Science and Engineering (AI/ML)**  
 K.R. Mangalam University  
 2026–2030
 
-## Currently Learning
+## 📚 Currently Learning
+
 - Python programming
 - Linux command line
-- Version control
+- Version control and GitHub workflows
 - AI and Machine Learning fundamentals
 
-## Connect With Me
-- GitHub: [Anushka6700](https://github.com/Anushka6700)
-- LinkedIn: Add your LinkedIn profile URL here.
+## 🔗 Connect With Me
+
+- **GitHub:** [Anushka6700](https://github.com/Anushka6700)
+- **LinkedIn:** [Anushka Khatana](https://www.linkedin.com/in/khatanaanushka301295/)
